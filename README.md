@@ -1,2 +1,3 @@
-# hirabah-project-docs
-Public technical documentation and portfolio of Hirabah software projects; no private code or operational data.
+# Hirabah Project Documentation
+
+Static technical overview for GitHub Pages. No proprietary application source, credentials, or operational data are published here.
